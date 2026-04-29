@@ -7,7 +7,7 @@ header_pages:
         - index.md
         - contact.md
 
-footer: '<a href="https://twitter.com/hot3eed">@hot3eed</a>'
+footer: '<a href="https://x.com/ab__rizk">@ab__rizk</a>'
 
 plugins:
   - jekyll-feed
